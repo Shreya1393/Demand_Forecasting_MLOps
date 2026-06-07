@@ -2,7 +2,7 @@
 
 ## 1. Project Overview & Motivation
 
-Let's be real—the biggest headache in retail isn't just selling products; it's inventory management. Understocking leads to lost revenue, and overstocking burns capital on warehousing. I built this end-to-end forecasting pipeline to tackle that exact problem using dynamic tabular feature engineering (lagging sales, rolling windows).
+Let's be real the biggest headache in retail isn't just selling products; it's inventory management. Understocking leads to lost revenue, and overstocking burns capital on warehousing. I built this end-to-end forecasting pipeline to tackle that exact problem using dynamic tabular feature engineering (lagging sales, rolling windows).
 
 **The Architectural Reality Check:** Since I wanted to build and test this quickly on a standard local setup (specifically, an Intel i3 CPU framework), I skipped heavy Deep Learning. I explicitly went with tree-based gradient boosting (XGBoost). It runs incredibly fast on a multi-core CPU, handles tabular data like a champ, and avoids the data-transfer latency you get when moving batches in and out of GPU memory. 
 
