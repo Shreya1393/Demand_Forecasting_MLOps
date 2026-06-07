@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# ML/Data artifacts (to keep repo lightweight)
+data/
+saved_models/
+mlruns/
+mlflow.db
+data_drift_report.html
+
+# IDEs
+.vscode/
+.idea/
