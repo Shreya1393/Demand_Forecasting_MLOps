@@ -80,7 +80,7 @@ python app.py
 Once your Flask app is running on port 5001, you can hit the `/predict` route. Here is a working `curl` command customized with Windows-friendly escaped quotes so it actually works in `cmd`.
 
 ```cmd
-curl -X POST http://127.0.0.1:5001/predict -H "Content-Type: application/json" -d "{\"item_id\": 1, \"lag_1\": 21, \"lag_7\": 19, \"rolling_mean_7\": 20.5}"
+curl -X POST http://127.0.0.1:5001/predict -H "Content-Type: application/json" -d "{\"item_id\": 1, \"lag_1\": 21, \"lag_7\": 19, \"rolling_mean_7\": 20.5, \"dow\": 5, \"month\": 12}"
 ```
 
 **Expected JSON Response:**

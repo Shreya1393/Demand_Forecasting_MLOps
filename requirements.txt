@@ -1,8 +1,10 @@
-pandas
+pandas<3
 numpy
 scikit-learn
 xgboost
 mlflow
-evidently
+evidently<0.7
 flask
 gunicorn
+
+pytest

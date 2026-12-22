@@ -12,7 +12,7 @@ def train():
     train_df = pd.read_csv("data/train.csv")
     test_df = pd.read_csv("data/test.csv")
     
-    features = ["item_id", "lag_1", "lag_7", "rolling_mean_7"]
+    features = ["item_id", "lag_1", "lag_7", "rolling_mean_7", "dow", "month"]
     target = "sales"
     
     X_train, y_train = train_df[features], train_df[target]
@@ -41,6 +41,11 @@ def train():
         
         mlflow.log_metric("rmse", rmse)
         mlflow.log_metric("mae", mae)
+
+        # Baseline: predict the average of the previous 7 days
+        baseline_mae = mean_absolute_error(y_test, X_test["rolling_mean_7"])
+        mlflow.log_metric("baseline_mae", baseline_mae)
+        print(f"Baseline MAE: {baseline_mae:.4f}")
         
         mlflow.xgboost.log_model(model, "model")
         

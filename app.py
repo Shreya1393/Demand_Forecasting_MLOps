@@ -17,7 +17,7 @@ else:
 def predict():
     try:
         data = request.get_json(force=True)
-        features = ["item_id", "lag_1", "lag_7", "rolling_mean_7"]
+        features = ["item_id", "lag_1", "lag_7", "rolling_mean_7", "dow", "month"]
         
         # create a dataframe from single input or batch
         if isinstance(data, dict):
